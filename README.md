@@ -15,6 +15,9 @@ Data Science Engineering student at the University of Michigan focused on applie
 - **USAA — Data Intern, CFO Future Leaders Program:** Built and deployed backend Python services behind versioned, reusable interfaces, with unit and integration testing. Designed modular workflows for feature engineering, model training, and evaluation, alongside parameterized Snowflake pipelines for reporting. Partnered across teams on requirements, schema checks, and data validation; added logging, alerting, and quality monitors to catch upstream drift before it affected downstream users.
 - **HARMAN International — Data Science Intern:** Designed Python data-validation and anomaly-detection workflows using statistical methods to handle changing data patterns. Built modular ETL pipelines that integrated enterprise sources into reusable datasets for analytics and downstream systems. Created CLI tools and shared utility modules that standardized data access and made pipeline setup faster for teammates.
 
-## Tools
+## Skills
 
-Python · SQL · PyTorch · scikit-learn · LightGBM · pandas · Snowflake
+- **Languages:** Python, SQL, C++, Java, JavaScript, TypeScript, Bash
+- **Machine learning & statistics:** PyTorch, scikit-learn, LightGBM, Hugging Face, PEFT/QLoRA, SHAP, deep learning, LLMs, feature engineering, model evaluation, experiment design, A/B testing, causal inference
+- **Data & visualization:** pandas, NumPy, Snowflake, ETL/ELT, SQL warehousing, dataset curation, data quality, Tableau, Power BI, PostgreSQL, Excel, Matplotlib, Seaborn, Plotly
+- **Engineering & tools:** FastAPI, REST APIs, Streamlit, LangChain, FAISS, Git, GitHub Actions, AWS, Docker, Kubernetes
