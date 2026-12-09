@@ -6,6 +6,7 @@ Data Science Engineering student at the University of Michigan focused on applie
 
 ## Featured projects
 
+- **[CodeSync](https://github.com/akashr-806/codesync)** — Collaborative coding rooms with shared Yjs editing, live presence, Redis-backed WebSocket relay, and locally sandboxed Python, JavaScript, and C++ execution.
 - **[Credit Risk Modeling](https://github.com/akashr-806/credit-risk-modeling)** — Loan-default prediction with feature engineering, LightGBM, SHAP explanations, and score-drift validation.
 - **[Financial Sentiment LLM](https://github.com/akashr-806/financial-sentiment-llm)** — Gemma fine-tuning with QLoRA, held-out evaluation, and a Streamlit inference app.
 - **[RAG Assistant](https://github.com/akashr-806/rag-assistant)** — Grounded question answering over technical documents, with semantic retrieval benchmarked against BM25.
